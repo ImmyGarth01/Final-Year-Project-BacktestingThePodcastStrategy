@@ -14,6 +14,8 @@ This preliminary investigation will establish the availability, accessibility an
 | S002 | 28/11/2026 | YouTube | Vox Markets Stock Picks | 2022-2023 | 2023 Hot Stocks Christmas,Hot Stocks on Vox Markerts (Boohoo)|
 | S003 | 28/11/2026 | YouTube |Investors' Chronicle| 2022-2023 | Why Sticking to the Knitting Works|
 | S004 | 28/11/2026 | YouTube |UK Stocks to Buy| 2022-2023 | 3 UK Stock to Buy May 2022, How I make $65K/Month
+| S005 | 28/11/2026 | YouTube |FTSE stock recommendations| 2022-2023 | My FTSE 100 mining stock tip for 2023
+| S005 | 28/11/2026 | YouTube |Aim Stock Picks| 2022-2023 | An AIM share tip and two stocks we've just bought
 
 ## Potential Sources
 
