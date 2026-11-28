@@ -10,9 +10,10 @@ This preliminary investigation will establish the availability, accessibility an
 
 | Search ID | Search Date | Platform | Search Terms | Filters | Observations |
 |---|---|---|---|---|---|
-| S001 | | YouTube | | 2022-2023 | |
-| S002 | | YouTube | | 2022-2023 | |
-| S003 | | YouTube | | 2022-2023 | |
+| S001 |28/11/2026 | Soundcloud | Twin Petes Investing | 2022-2023 | no.117, no.115, no.76, No.88|
+| S002 | 28/11/2026 | YouTube | Vox Markets Stock Picks | 2022-2023 | 2023 Hot Stocks Christmas,Hot Stocks on Vox Markerts (Boohoo)|
+| S003 | 28/11/2026 | YouTube |Investors' Chronicle| 2022-2023 | Why Sticking to the Knitting Works|
+| S004 | 28/11/2026 | YouTube |UK Stocks to Buy| 2022-2023 | 3 UK Stock to Buy May 2022, How I make $65K/Month
 
 ## Potential Sources
 
